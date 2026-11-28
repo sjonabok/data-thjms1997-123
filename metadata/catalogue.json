@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-thjms1997-123",
+  "source_url": "https://sarpur.is/is/collection/item/330863/",
+  "assembled_on": "2026-11-28",
+  "object": {
+    "title": "Munsturbók",
+    "museum": "Þjóðminjasafn Íslands",
+    "museum_no": "B: 1997-123",
+    "dates": "1700 - 1800",
+    "year_from": "1700",
+    "year_to": "1800",
+    "people_on_record": "Margrét Jóhannsdóttir (28.3.1904 - 20.02.1971) Notandi / Gefandi: Jóhanna Guðrún Kristjánsdóttir (*11.3.1941)",
+    "material": "Pappír / Pergament",
+    "dimensions": "22 x 17.5 cm",
+    "keywords": "Munsturbók",
+    "n_images": "2",
+    "record_id": "330863"
+  },
+  "overview": {
+    "catalogue_note": null
+  },
+  "provenance": [],
+  "exhibition_history": [],
+  "catalogue_raisonne": [],
+  "references": [
+    {
+      "citation_as_listed": "Kristín Schmidhauser Jónsdóttir, Sjónabók frá 18. öld, Hugur og hönd 2000, bls. 32-34.",
+      "source_url": "https://sarpur.is/is/collection/item/330863/",
+      "author": "Kristín Schmidhauser Jónsdóttir",
+      "title": "Sjónabók frá 18. öld",
+      "journal": "Hugur og hönd",
+      "year": 2000,
+      "pages": "32–34"
+    }
+  ],
+  "linked_records": [
+    {
+      "url": "https://github.com/HiDefTextiles/Sjonabok/blob/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720/sarpur/records.csv",
+      "role": "Source record snapshot in Sjónabók",
+      "record_id": "330863",
+      "retrieved_on": "2026-11-25"
+    },
+    {
+      "url": "https://github.com/HiDefTextiles/Sjonabok/blob/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720/gallery/map/manuscripts.csv",
+      "role": "Sjónabók manuscript catalogue"
+    }
+  ],
+  "access_notes": [],
+  "manuscript_catalogue": {
+    "map_no": "3",
+    "id": "Þjms. 1997-123",
+    "who": "Ingibjörg Eiríksdóttir",
+    "when_label": "18th century",
+    "when_start": "1700",
+    "when_end": "1799",
+    "date_on_record": "FALSE",
+    "where": "Steinsstaðir",
+    "place_type": "owned/associated here",
+    "country": "Iceland",
+    "repository": "Þjóðminjasafn Íslands",
+    "confidence": "low-medium",
+    "source": "Þjóðminjasafn Íslands/Sarpur; Kristín Schmidhauser Jónsdóttir, Hugur og hönd 35 (2000), 32–34"
+  },
+  "dataset_catalogue": {
+    "code": "Þjms. 1997-123",
+    "title": "Sjónabók · Þjms. 1997-123",
+    "author": "",
+    "place": "Steinsstaðir",
+    "year": "18th century",
+    "holder": "Þjóðminjasafn Íslands",
+    "accession": "Þjms. 1997-123",
+    "rights": "Public-domain manuscript patterns",
+    "record_url": "https://sarpur.is/is/collection/item/330863/",
+    "status": "Digitised grids from the Sjónabók project"
+  },
+  "section_status": {
+    "provenance": "not_available_in_consulted_records",
+    "exhibition_history": "not_available_in_consulted_records",
+    "catalogue_raisonne": "not_available_in_consulted_records",
+    "references": "recorded"
+  }
+}
