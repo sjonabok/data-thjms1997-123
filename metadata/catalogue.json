@@ -32,6 +32,13 @@
       "journal": "Hugur og hönd",
       "year": 2000,
       "pages": "32–34"
+    },
+    {
+      "title": "Íslensk sjónabók",
+      "url": "https://archive.org/details/islensksjonabok0000unse",
+      "year": 2009,
+      "role": "modern chart edition and upstream transcription source",
+      "scope": "Modern edition of this manuscript’s historical charts. Its accompanying EPS figures are the immediate source of the upstream TXT grids. See books/charts.csv for existing plate and upstream grid identifiers."
     }
   ],
   "linked_records": [
