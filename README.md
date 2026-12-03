@@ -2,9 +2,9 @@
 
 Digitised stitch grids from the manuscript held by Þjóðminjasafn Íslands. The dataset contains 69 two-colour grids, 0 multicolour or multi-mark grids, and 7 alphabet sheets.
 
-- [Browse and download the TXT grids](https://hideftextiles.github.io/sjonabok-data-thjms1997-123/)
+- [Browse and download the TXT grids](https://sjonabok.github.io/data-thjms1997-123/)
 - [Source record](https://sarpur.is/is/collection/item/330863/)
-- [Sjónabók source revision](https://github.com/HiDefTextiles/Sjonabok/tree/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720)
+- [Sjónabók source revision](https://github.com/sjonabok/Sjonabok/tree/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720)
 
 The files retain the upstream grid contents and names. `books/charts.csv` records each plate, chart group and original path. The `provenance/` directory records the manuscript and the upstream repeat, seed, alphabet and mark metadata available for it. The two-colour collection can include reduced repeat units, as described in Sjónabók.
 
